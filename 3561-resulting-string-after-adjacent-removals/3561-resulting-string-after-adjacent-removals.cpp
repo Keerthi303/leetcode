@@ -1,28 +1,20 @@
 class Solution {
 public:
     string resultingString(string s) {
-        int i = 1;
-        int n = s.size();
-        stack<char> st;
+        string st;
         for(auto i : s){
             int d;
-            if(!st.empty())
-               d = abs(st.top()-i);
+            if(st.size() != 0)
+               d = abs(st[st.size()-1]-i);
             else d = -1;
-            if(st.empty()){
-                st.push(i);
+            if(st.size()==0){
+                st.push_back(i);
             }
-            else if(d == 1 || (i == 'a' && st.top() == 'z')||(i == 'z'&& st.top() == 'a')){
-                st.pop();
+            else if(d == 1 || (i == 'a' && st[st.size()-1] == 'z')||(i == 'z'&& st[st.size()-1]== 'a')){
+                st.pop_back();
             }
-            else st.push(i);
+            else st.push_back(i);
         }
-        string ans = "";
-        while (!st.empty()) {
-        ans += st.top();
-        st.pop();
-        }
-         reverse(ans.begin(),ans.end());
-         return ans;
+         return st;
     }
 };
