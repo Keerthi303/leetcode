@@ -78,6 +78,7 @@
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Keerthi303/leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1922-count-good-numbers](https://github.com/Keerthi303/leetcode/tree/master/1922-count-good-numbers) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/Keerthi303/leetcode/tree/master/2324-find-triangular-sum-of-an-array) |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Keerthi303/leetcode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2481-strictly-palindromic-number](https://github.com/Keerthi303/leetcode/tree/master/2481-strictly-palindromic-number) |
 | [2507-number-of-common-factors](https://github.com/Keerthi303/leetcode/tree/master/2507-number-of-common-factors) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/Keerthi303/leetcode/tree/master/2521-distinct-prime-factors-of-product-of-array) |
@@ -275,6 +276,7 @@
 | [2386-min-max-game](https://github.com/Keerthi303/leetcode/tree/master/2386-min-max-game) |
 | [2421-maximum-number-of-pairs-in-array](https://github.com/Keerthi303/leetcode/tree/master/2421-maximum-number-of-pairs-in-array) |
 | [2438-range-product-queries-of-powers](https://github.com/Keerthi303/leetcode/tree/master/2438-range-product-queries-of-powers) |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Keerthi303/leetcode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/Keerthi303/leetcode/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2486-most-frequent-even-element](https://github.com/Keerthi303/leetcode/tree/master/2486-most-frequent-even-element) |
 | [2502-sort-the-people](https://github.com/Keerthi303/leetcode/tree/master/2502-sort-the-people) |
@@ -481,6 +483,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/Keerthi303/leetcode/tree/master/0204-count-primes) |
 | [0866-prime-palindrome](https://github.com/Keerthi303/leetcode/tree/master/0866-prime-palindrome) |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Keerthi303/leetcode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2507-number-of-common-factors](https://github.com/Keerthi303/leetcode/tree/master/2507-number-of-common-factors) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/Keerthi303/leetcode/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2523-closest-prime-numbers-in-range](https://github.com/Keerthi303/leetcode/tree/master/2523-closest-prime-numbers-in-range) |
