@@ -134,6 +134,7 @@
 | [0657-robot-return-to-origin](https://github.com/Keerthi303/leetcode/tree/master/0657-robot-return-to-origin) |
 | [0692-top-k-frequent-words](https://github.com/Keerthi303/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0841-shortest-distance-to-a-character](https://github.com/Keerthi303/leetcode/tree/master/0841-shortest-distance-to-a-character) |
+| [0848-shifting-letters](https://github.com/Keerthi303/leetcode/tree/master/0848-shifting-letters) |
 | [0953-reverse-only-letters](https://github.com/Keerthi303/leetcode/tree/master/0953-reverse-only-letters) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Keerthi303/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1078-remove-outermost-parentheses](https://github.com/Keerthi303/leetcode/tree/master/1078-remove-outermost-parentheses) |
@@ -229,6 +230,7 @@
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Keerthi303/leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0841-shortest-distance-to-a-character](https://github.com/Keerthi303/leetcode/tree/master/0841-shortest-distance-to-a-character) |
 | [0845-longest-mountain-in-array](https://github.com/Keerthi303/leetcode/tree/master/0845-longest-mountain-in-array) |
+| [0848-shifting-letters](https://github.com/Keerthi303/leetcode/tree/master/0848-shifting-letters) |
 | [0867-transpose-matrix](https://github.com/Keerthi303/leetcode/tree/master/0867-transpose-matrix) |
 | [0932-monotonic-array](https://github.com/Keerthi303/leetcode/tree/master/0932-monotonic-array) |
 | [0941-sort-array-by-parity](https://github.com/Keerthi303/leetcode/tree/master/0941-sort-array-by-parity) |
@@ -355,6 +357,7 @@
 | [0523-continuous-subarray-sum](https://github.com/Keerthi303/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Keerthi303/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Keerthi303/leetcode/tree/master/0724-find-pivot-index) |
+| [0848-shifting-letters](https://github.com/Keerthi303/leetcode/tree/master/0848-shifting-letters) |
 | [1310-xor-queries-of-a-subarray](https://github.com/Keerthi303/leetcode/tree/master/1310-xor-queries-of-a-subarray) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/Keerthi303/leetcode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1603-running-sum-of-1d-array](https://github.com/Keerthi303/leetcode/tree/master/1603-running-sum-of-1d-array) |
